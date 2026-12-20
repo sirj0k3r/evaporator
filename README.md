@@ -1,4 +1,4 @@
-# Steam Hidden Games Remover
+# Evaporator
 
 Removes games from your Steam account in bulk by driving the **native Steam client's own interface**: it right-clicks each game in *Hidden Games* and goes through **Manage → Remove from account → Remove**, exactly as you would by hand.
 
