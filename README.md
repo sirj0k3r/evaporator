@@ -93,7 +93,7 @@ The sidebar method is simpler and has the stronger safety check. Use it unless y
 |---|---|
 | `remove.py` | The script |
 | `skip.txt` | Entries never to touch, one per line: game names (sidebar) or App IDs (posters). Non-removable games are added automatically; **add your keepers by hand** |
-| `removed.log` | Everything that happened: removals, skips, waits, stops, watchdog actions |
+| `removed.log` | Everything that happened: removals, skips, waits, stops |
 
 To protect a game under both methods, put both its name (exactly as shown in the sidebar) and its App ID in `skip.txt`.
 
@@ -109,7 +109,7 @@ To protect a game under both methods, put both its name (exactly as shown in the
 
 Occasionally Steam freezes with this message while the script is connected. You need to restart the script if this happens.
 
-Restarting loses nothing: progress is Steam's own list plus `skip.txt`. Watchdog actions show up in `removed.log` with a `[watchdog]` prefix.
+Restarting loses nothing: progress is Steam's own list plus `skip.txt`.
 
 ## Exit codes
 
